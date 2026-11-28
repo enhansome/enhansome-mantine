@@ -19,7 +19,7 @@
             "open_issues": 1,
             "owner": "mantinedev",
             "repo": "next-pages-template",
-            "stars": 511,
+            "stars": 510,
             "topics": [
               "nextjs",
               "react",
@@ -298,8 +298,8 @@
             "id": 1461763410,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-26T17:15:10Z",
-            "open_issues": 0,
+            "last_commit": "2026-11-28T12:54:48Z",
+            "open_issues": 2,
             "owner": "gfazioli",
             "repo": "next-app-mantine-docs-template",
             "stars": 1,
@@ -374,7 +374,7 @@
                 "open_issues": 34,
                 "owner": "lyc8503",
                 "repo": "UptimeFlare",
-                "stars": 3961,
+                "stars": 3959,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:37:57.519Z"
@@ -391,7 +391,7 @@
                 "id": 623085657,
                 "language": "TypeScript",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-27T21:28:46Z",
+                "last_commit": "2026-11-28T17:48:33Z",
                 "open_issues": 70,
                 "owner": "IgnisDa",
                 "repo": "ryot",
@@ -511,7 +511,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:11:09.937Z",
+    "last_updated": "2026-11-28T22:33:13.365Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of mantine docs, libs and resources",
